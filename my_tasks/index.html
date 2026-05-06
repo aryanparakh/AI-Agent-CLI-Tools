@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Tasks Todo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-project-type="todo">
+    <main class="todo-page">
+      <section class="todo-shell">
+        <div class="todo-intro">
+          <p class="eyebrow">Productivity app</p>
+          <h1>Stay focused and finish what matters</h1>
+          <p class="hero-text">A simple but polished productivity experience with task entry, completion tracking and filters for day-to-day planning.</p>
+        </div>
+
+        <section class="todo-card">
+          <form class="todo-form" id="todo-form">
+            <input id="todo-input" type="text" placeholder="Add a new task" required />
+            <button class="primary-btn" type="submit">Add Task</button>
+          </form>
+
+          <div class="todo-toolbar">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="active" type="button">Active</button>
+            <button class="filter-btn" data-filter="done" type="button">Completed</button>
+          </div>
+
+          <ul class="todo-list" id="todo-list"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

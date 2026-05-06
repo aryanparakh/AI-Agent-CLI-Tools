@@ -1,0 +1,17 @@
+{
+  "name": "assignment-02-ai-agent-cli-tool",
+  "version": "1.0.0",
+  "description": "Conversational CLI AI agent that generates a Scaler Academy landing page clone.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cli",
+    "ai-agent",
+    "nodejs",
+    "scaler-clone"
+  ],
+  "license": "MIT"
+}

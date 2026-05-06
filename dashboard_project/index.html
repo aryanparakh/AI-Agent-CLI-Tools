@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Project Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-project-type="dashboard">
+    <div class="dashboard-shell">
+      <aside class="sidebar">
+        <div class="brand sidebar-brand">
+          <span class="brand-mark">D</span>
+          <span class="brand-text">Dashboard Project</span>
+        </div>
+        <nav class="sidebar-nav">
+          <a class="active" href="#">Overview</a>
+          <a href="#">Analytics</a>
+          <a href="#">Projects</a>
+          <a href="#">Team</a>
+          <a href="#">Settings</a>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">Team dashboard</p>
+            <h1>Track performance, teams and metrics in one place</h1>
+            <p class="hero-text">A clean admin-style interface with overview cards, recent activity, performance insights and an information hierarchy that is easy to scan.</p>
+          </div>
+          <a class="primary-btn" href="#">Export Report</a>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <span>Revenue</span>
+            <strong>$128.4K</strong>
+            <p>+12.4% from last month</p>
+          </article>
+          <article class="stat-card">
+            <span>Active Users</span>
+            <strong>18,240</strong>
+            <p>Steady engagement across segments</p>
+          </article>
+          <article class="stat-card">
+            <span>Conversion</span>
+            <strong>7.9%</strong>
+            <p>Improved by onboarding experiments</p>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel chart-panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-label">Performance</p>
+                <h2>Weekly growth snapshot</h2>
+              </div>
+              <span class="chip">Updated today</span>
+            </div>
+            <div class="chart-bars">
+              <div style="height: 38%"></div>
+              <div style="height: 52%"></div>
+              <div style="height: 61%"></div>
+              <div style="height: 74%"></div>
+              <div style="height: 68%"></div>
+              <div style="height: 85%"></div>
+              <div style="height: 92%"></div>
+            </div>
+          </article>
+
+          <article class="panel activity-panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-label">Live activity</p>
+                <h2>Recent updates</h2>
+              </div>
+            </div>
+            <ul class="activity-list">
+              <li><strong>Design team</strong><span>Published a new onboarding flow</span></li>
+              <li><strong>Marketing</strong><span>Campaign CTR increased by 18%</span></li>
+              <li><strong>Support</strong><span>Average resolution time dropped to 2.1h</span></li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
